@@ -17,6 +17,7 @@
     <a href="#register">Registration</a>
     <a href="#queue">Queue Status</a>
     <a href="#contact">Contact</a>
+    <a herf="#java-concepts">Java Cocepts</a>
 </nav>
 
 <section class="home" id="home">
@@ -87,6 +88,55 @@
 <footer>
     <p>©️ 2027 Hospital Queue Management System</p>
 </footer>
+    <section id="java-concepts">
+    <h2>Java OOP Concepts</h2>
+
+    <h3>Inheritance and Polymorphism</h3>
+
+    <p>
+        This hospital queue management system
+        demonstrates Java inheritance,
+        polymorphism and method overriding.
+    </p>
+
+    <h3>Java Source Code</h3>
+
+    <pre>
+class Patient {
+    String name;
+
+    Patient(String name) {
+        this.name = name;
+    }
+
+    void getPriority() {
+        System.out.println("Normal Queue");
+    }
+}
+
+class EmergencyPatient extends Patient {
+    EmergencyPatient(String name) {
+        super(name);
+    }
+
+    @Override
+    void getPriority() {
+        System.out.println("Emergency Priority");
+    }
+}
+
+class RegularPatient extends Patient {
+    RegularPatient(String name) {
+        super(name);
+    }
+
+    @Override
+    void getPriority() {
+        System.out.println("Regular Priority");
+    }
+}
+    </pre>
+</section>
 
 </body>
 </html>
